@@ -1,6 +1,8 @@
 @echo off
 setlocal
-cd /d "%~dp0"
+
+set "SITE_DIR=c:\Users\dejtu\.gemini\antigravity\scratch\devin-tucker-site"
+cd /d "%SITE_DIR%"
 
 set "PORT=8080"
 set "SITE_URL=http://localhost:%PORT%/"
@@ -19,7 +21,7 @@ if not exist "%FF_EXE%" set "FF_EXE=%LOCALAPPDATA%\Mozilla Firefox\firefox.exe"
 netstat -ano | findstr /R /C:":%PORT% .*LISTENING" >nul 2>&1
 if errorlevel 1 (
     echo Starting Devin Tucker local server on port %PORT%...
-    start "Devin Tucker Local Server (Port %PORT%)" /min "%PY_EXE%" "%~dp0server.py" %PORT%
+    start "Devin Tucker Local Server (Port %PORT%)" /min "%PY_EXE%" "%SITE_DIR%\server.py" %PORT%
     timeout /t 1 /nobreak >nul
 ) else (
     echo Local server is already running on port %PORT%.
