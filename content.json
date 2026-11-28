@@ -1,6 +1,6 @@
 {
   "settings": {
-    "email": "hello@yourdomain.com",
+    "email": "",
     "bookingUrl": "https://cal.com/yourname/intro",
     "formEndpoint": "",
     "domain": "https://www.yourdomain.com"
@@ -84,10 +84,10 @@
     "home.services.3.link": "More about video editing in Portland",
     "home.about.heading": "More about me",
     "home.about.p1": "I film events and make short films about movement, and I edit everything myself.",
-    "home.about.p2": "I film events because the best moments are never on the schedule. I film circus and dance because I perform and teach it, so I know when to move closer and when to stay out of the way.",
-    "home.about.p3": "I often work with Slipstream Circus Collective, the Portland circus and digital arts collective I founded.",
+    "home.about.p2": "placeholder",
+    "home.about.p3": "placeholder",
     "home.about.direct_label": "Write directly:",
-    "global.email": "hello@yourdomain.com",
+    "global.email": "",
     "home.about.loc": "Portland, Oregon. Vimeo and Instagram links go here.",
     "form.title": "Tell me about your project",
     "form.intro": "Share the kind of film, what it is for, and when.",
@@ -231,6 +231,7 @@
     "notfound.lede": "The rings are keeping busy, though. While they do, here are a few places that do exist.",
     "notfound.btn_home": "Back to the start",
     "notfound.link_work": "See the work",
-    "notfound.link_contact": "Say hello"
+    "notfound.link_contact": "Say hello",
+    "__email__": ""
   }
 }
